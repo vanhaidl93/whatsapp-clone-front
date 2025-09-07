@@ -1,0 +1,10 @@
+<div class="h-100">
+  <div class="d-flex flex-column overflow-y-auto h-100 w-100">
+    @for(conversation of conversations; track conversation.publicId){
+      <app-conversation [conversation]="conversation"
+      [connectedUser]="connectedUser!"
+      (select)="onSelectedConversation($event)"
+      (delete)="onDeletedConversation($event)"></app-conversation>
+    }
+  </div>
+</div>

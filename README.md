@@ -1,27 +1,43 @@
-# WhatsappCloneFront
+# 💬 Whatsapp-clone-frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
+## Introduction:
+🚀 This Whatsapp-clone-backend is a chat application built with modern technologies
+designed for learning purposes.
 
-## Development server
+🎯 We'll have an all most fully functional chat application platform:
+- 🔐 User authentication (login, signup) with Keycloak.
+- 💬 Create one-to-one conversations between users
+- 📎 Send text and media messages (images, files, etc.), emojs
+- 📥 Download shared media files
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🛠️ Tech Stack
+- **Angular v18** — frontend framework.
+- **ng-bootstrap 17** — CSS framework for responsive UI.
+- **Keycloak-js** authentication using PKCE Grant Flow.
+- **ngxtension, rxjs** — utility libraries for reactive programming.
 
-## Code scaffolding
+## 🧪 How to Run
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+### Prerequisites
+- Clone this repository.
+- Visual Studio Code (recommended).
+- Node.js 20.
+- Make sure the backend is running: [whatsapp-clone-back](https://github.com/vanhaidl93/whatsapp-clone-back.git)
 
-## Build
+### Running resource - _Windows OS_
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+1. Clone the repository:
+```sh
+  git clone https://github.com/vanhaidl93/whatsapp-clone-front
+  cd whatsapp-clone-front
+```
 
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+2. Install library:
+```sh
+  npm install
+```
+5. Run the application:
+```sh
+  npm run start
+```
+- Add optional note: “The app will run on `http://localhost:4200` by default.”

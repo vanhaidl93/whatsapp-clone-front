@@ -1,0 +1,14 @@
+@if(message()){
+  <div class="send-state d-flex position-relative"
+    [class.message-viewed]="message().state! ==='READ' ">
+   
+    @if(message().state==='SENT' || message().state === 'RECEIVED' || message().state === 'READ'){
+      <fa-icon icon="check"></fa-icon>
+    }
+
+    @if(message().state === 'RECEIVED' || message().state === 'READ'){
+      <fa-icon icon="check" class="icon-received position-absolute"></fa-icon>
+    }
+  </div>
+}
+
